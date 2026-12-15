@@ -12,7 +12,7 @@
   </a>
 </p>
 
-### HBC+ · Home Battery Control Plus
+### HBC+ · Home Battery Control Plus · [Website](https://hbcplus.eu)
 
 Phase-aware home battery control for Home Assistant and Node-RED: Marstek Venus E batteries, a phase guard per phase, dynamic prices and peak shaving, without vendor lock-in.
 
