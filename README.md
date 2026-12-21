@@ -4,13 +4,13 @@
   </a>
 </p>
 
-### Coming soon: HBC+ v1.3 · 22 December 2026
+### New: HBC+ v1.3 · 22 December 2026
 
-<p align="center">
-  <a href="https://github.com/CodeRubbere/HASS-HBC-Plus">
-    <img src="assets/hbc-plus-v1.3-coming-soon.png" alt="HBC+ v1.3, coming soon on 22 December 2026: built for 2027 energy prices" width="820">
-  </a>
-</p>
+
+https://github.com/user-attachments/assets/09568924-88a5-44ae-a788-06b789c96b2a
+
+
+[Download v1.3](https://github.com/CodeRubbere/HASS-HBC-Plus/releases/latest) · [What's new](https://github.com/CodeRubbere/HASS-HBC-Plus/blob/main/docs/release-notes/v1.3.md)
 
 ### HBC+ · Home Battery Control Plus · [Website](https://hbcplus.eu)
 
